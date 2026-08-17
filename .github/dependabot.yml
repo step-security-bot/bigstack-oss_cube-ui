@@ -27,3 +27,8 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: npm
+    directory: /packages/ui
+    schedule:
+      interval: daily
